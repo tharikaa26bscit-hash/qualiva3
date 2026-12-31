@@ -1,0 +1,32 @@
+[
+  {
+    "id": "QLV-101",
+    "title": "Packaging Line A Seal Check",
+    "category": "Packaging",
+    "priority": "High",
+    "assignee": "Ananya Rao",
+    "location": "Plant 1 · Bay 3",
+    "notes": "Verify heat-seal integrity and barcode print contrast across 20 sample units.",
+    "status": "inProgress",
+    "tasks": [
+      { "id": "t1", "title": "Inspect heat-seal temperature log", "isDone": true },
+      { "id": "t2", "title": "Sample 20 pouches for air leaks", "isDone": true },
+      { "id": "t3", "title": "Scan batch barcode readability", "isDone": false }
+    ]
+  },
+  {
+    "id": "QLV-102",
+    "title": "Warehouse Fire Safety Audit",
+    "category": "Safety",
+    "priority": "Critical",
+    "assignee": "Karthik Nair",
+    "location": "East Storage Wing",
+    "notes": "Monthly compliance audit covering extinguishers, exits, and alarm panels.",
+    "status": "passed",
+    "tasks": [
+      { "id": "t4", "title": "Check extinguisher pressure gauges", "isDone": true },
+      { "id": "t5", "title": "Verify emergency exits are unobstructed", "isDone": true },
+      { "id": "t6", "title": "Test corridor emergency lighting", "isDone": true }
+    ]
+  }
+]
