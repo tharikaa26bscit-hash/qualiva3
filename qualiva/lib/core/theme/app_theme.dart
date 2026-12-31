@@ -60,7 +60,7 @@ class AppTheme {
           color: AppColors.lightTextPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 0,
         color: AppColors.lightSurface,
         margin: EdgeInsets.zero,
@@ -161,7 +161,7 @@ class AppTheme {
           color: AppColors.darkTextPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 0,
         color: AppColors.darkSurface,
         margin: EdgeInsets.zero,
